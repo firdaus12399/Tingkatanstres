@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="id">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Pertanyaan 8 — StresCheck</title>
+<link rel="stylesheet" href="styles.css"/></head>
+<body>
+<div class="container">
+  <header class="header">
+    <div class="brand"><div class="logo">SC</div><div><div class="title">StresCheck</div><div style="font-size:13px;color:var(--muted)">Kuis</div></div></div>
+    <nav class="nav"><a href="index.html">Beranda</a><a href="about.html">Tentang</a></nav>
+  </header>
+
+  <section class="card">
+    <div style="display:flex;justify-content:space-between;align-items:center">
+      <div id="page-label">Pertanyaan 8 dari 12</div>
+      <div style="font-size:13px;color:var(--muted)">Progress</div>
+    </div>
+    <div class="progress"><i style="width:0%"></i></div>
+
+    <div class="question" role="group" aria-labelledby="q-text">
+      <div id="q-text" style="font-weight:700">Pertanyaan 8 ...</div>
+      <div id="opts" class="options" style="margin-top:12px"></div>
+
+      <div style="display:flex;gap:12px;margin-top:18px">
+        <button class="button" onclick="goTo('q7.html')" style="background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)">Kembali</button>
+        <button id="next-btn" class="button" onclick="goTo('q9.html')" disabled>Selanjutnya</button>
+      </div>
+    </div>
+  </section>
+
+  <div class="footer">
+    <div style="color:var(--muted)">Jawaban tersimpan di perangkat Anda.</div>
+    <div><a href="#" onclick="resetQuiz();return false" style="color:var(--muted)">Mulai ulang</a></div>
+  </div>
+</div>
+<script src="script.js"></script>
+<script>setupQuestionPage(8);</script>
+</body>
+</html>

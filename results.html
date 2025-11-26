@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="id">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Hasil — StresCheck</title>
+<link rel="stylesheet" href="styles.css"/></head>
+<body>
+<div class="container">
+  <header class="header">
+    <div class="brand"><div class="logo">SC</div><div><div class="title">StresCheck</div><div style="font-size:13px;color:var(--muted)">Hasil Kuis</div></div></div>
+    <nav class="nav"><a href="index.html">Beranda</a><a href="about.html">Tentang</a></nav>
+  </header>
+
+  <section class="card" style="text-align:center">
+    <h2 class="h1">Hasil Anda</h2>
+    <div class="results-score" id="res-score">--%</div>
+    <div style="font-weight:700" id="res-level">-</div>
+    <div style="color:var(--muted)" id="res-total">-</div>
+
+    <div id="reco" class="reco" style="text-align:left"></div>
+
+    <div style="margin-top:16px;display:flex;gap:12px;justify-content:center">
+      <a class="button" href="index.html">Selesai</a>
+      <a class="button" href="instructions.html" style="background:transparent;border:1px solid rgba(255,255,255,0.06)">Ulangi Kuis</a>
+    </div>
+  </section>
+
+  <div class="footer">
+    <div style="color:var(--muted)">Informasi: ini bukan diagnosis profesional.</div>
+    <div>© 2025 StresCheck</div>
+  </div>
+</div>
+<script src="script.js"></script>
+<script>showResultPage();</script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+
+/* styles.css - Luxurious design, responsive, accessible */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap');
+
+:root{
+  --bg1: linear-gradient(135deg,#0f172a 0%, #0b1220 50%, #051428 100%);
+  --card: rgba(255,255,255,0.06);
+  --glass: rgba(255,255,255,0.04);
+  --accent: #9f7aea;
+  --accent-2: #f472b6;
+  --muted: rgba(255,255,255,0.65);
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;background:var(--bg1);color:#eef2ff;font-family:Inter,system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial;}
+.container{max-width:980px;margin:40px auto;padding:28px;}
+.header{
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
+  padding:18px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
+  backdrop-filter: blur(8px);box-shadow: 0 6px 30px rgba(2,6,23,0.6);
+}
+.brand{display:flex;gap:12px;align-items:center}
+.logo{
+  width:64px;height:64px;border-radius:12px;
+  background:linear-gradient(135deg,var(--accent),var(--accent-2));
+  display:grid;place-items:center;font-weight:700;font-family:Playfair Display;font-size:22px;color:white;
+  box-shadow: 0 6px 20px rgba(159,122,234,0.18), inset 0 -4px 18px rgba(255,255,255,0.06);
+}
+.title{font-family:Playfair Display;font-size:20px}
+.nav a{color:var(--muted);text-decoration:none;margin-left:12px;font-weight:600}
+.hero{
+  margin-top:28px;padding:34px;border-radius:16px;background:linear-gradient(180deg, rgba(255,255,255,0.025), rgba(255,255,255,0.01));
+  display:flex;gap:24px;align-items:center;
+}
+.hero-left{flex:1}
+.hero-right{width:260px}
+.card{background:var(--card);padding:20px;border-radius:12px;box-shadow: 0 10px 30px rgba(2,6,23,0.6);}
+
+.h1{font-family:Playfair Display;font-size:28px;margin:0 0 8px}
+.lead{color:var(--muted);margin-bottom:12px}
+
+.button{
+  display:inline-block;padding:12px 18px;border-radius:10px;background:linear-gradient(90deg,var(--accent),var(--accent-2));
+  color:white;text-decoration:none;font-weight:700;box-shadow: 0 8px 30px rgba(159,122,234,0.18);
+}
+
+.progress{
+  height:14px;background: rgba(255,255,255,0.04);border-radius:10px;overflow:hidden;margin-top:14px;
+}
+.progress > i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--accent-2));width:0%}
+
+.question{
+  margin-top:20px;padding:22px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+}
+.options{display:flex;flex-direction:column;gap:12px;margin-top:12px}
+.option{
+  background:var(--glass);padding:14px;border-radius:10px;border:1px solid rgba(255,255,255,0.03);
+  cursor:pointer;font-weight:600;color:var(--muted);
+}
+.option.selected{outline:3px solid rgba(159,122,234,0.12);background:linear-gradient(90deg, rgba(159,122,234,0.06), rgba(244,114,182,0.03));color:white}
+
+.footer{margin-top:28px;color:var(--muted);font-size:14px;display:flex;justify-content:space-between;align-items:center}
+
+.results-score{font-family:Playfair Display;font-size:48px;margin:12px 0}
+.reco{margin-top:12px;padding:14px;border-radius:10px;background:rgba(0,0,0,0.12);}
+
+@media (max-width:720px){
+  .container{padding:16px;margin:18px auto}
+  .hero{flex-direction:column}
+  .hero-right{width:100%}
+  .logo{width:56px;height:56px}
+}
